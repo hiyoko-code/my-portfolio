@@ -1,0 +1,182 @@
+@charset "UTF-8";
+
+/*共通スタイル*/
+ * {
+    box-sizing: border-box;
+ }
+ html {
+    font-size: 100%;
+ }
+ body {
+    color: #24292E;
+    font-family: "Crimson Text", serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+ }
+ img {
+   max-width: 100%;
+   height: auto;
+   vertical-align: bottom;
+ }
+ ul {
+   list-style: none;
+ }
+ a {
+   text-decoration: none;
+   color: #24292E;
+ }
+.wrapper {
+   max-width: 1200px;
+   margin: 0 auto;
+   padding: 0 4%;
+}
+.inner {
+  max-width: 600px;
+  margin: 50px auto;
+}
+
+ /*ヘッダー*/
+ header {
+   height: 100px;
+   width: 100%;
+   background-color: #add8e6;
+   position: fixed;
+   top: 0;
+   left: 0;
+   z-index: 100;
+ }
+
+ header .header-flex {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   height: 100px;
+ }
+ header .header-list {
+   display: flex;
+   gap: 30px;
+   align-items: center;
+ }
+ header .logo:hover {
+   opacity: .5;
+ }
+ header .header-list a:hover {
+   opacity: .5;
+ }
+
+ /* メイン */
+ main {
+  flex: 1;
+  padding-top: 120px;
+ }
+
+ /* 制作実績&お仕事 */
+.production,
+.work {
+  text-align: center;
+ }
+.production .production-page,
+.work .work-page {
+  margin: 50px 0;
+}
+.production .production-page img,
+.work .work-page img {
+  width: 70%;
+  height: 480px;
+  object-fit: cover;
+}
+ 
+/* お問い合わせ */
+.contact h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.contact form {
+  display: flex;
+  flex-direction: column;
+}
+.contact input,
+.contact textarea {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  padding: 10px;
+  font-size: 1rem;
+}
+.contact button {
+  background-color: #4CAF50;
+  color: #fff;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  padding: 10px 20px;
+  font-size: 1rem;
+}
+.contact button:hover {
+  background-color: #45a049;
+}
+
+/* sns */
+.sns {
+  padding: 40px 4% 60px 4%;
+  text-align: center;
+}
+.sns .sns-link {
+  display: block;
+  margin-top: 50px;
+}
+.sns .sns-icon {
+  font-size: 120px;
+  color: #E1306C;
+  transition: 0.3s;
+}
+.sns .sns-icon:hover {
+  opacity: .7;
+}
+
+/* フッター */
+footer {
+  background-color: #add8e6;
+  padding: 10px 0;
+  text-align: center;
+}
+footer p{
+  font-size: .75rem;
+}
+
+/* タブレットレスポンシブ対応（768px以下） */
+@media (max-width:768px) {
+    header .header-flex .logo h1 {
+      font-size: 1.25rem;
+    }
+    header .header-flex .header-list li {
+      font-size: .75rem;
+    }
+    .production .production-page img,
+    .work .work-page img {
+      width: 85%;
+    }
+}
+/* スマホレスポンシブ対応（480px以下） */
+@media (max-width: 480px) {
+   header .header-flex .logo h1 {
+      font-size: 1rem;
+    }
+   header .header-flex .header-list {
+      gap: 15px;
+    }   
+  header .header-flex .header-list li {
+      font-size: .625rem;
+    } 
+    p {
+      font-size: .9375rem;
+    }
+    .production .production-page img ,
+    .work .work-page img {
+      width: 100%;
+    }
+    .sns .sns-icon {
+      font-size:100px;
+    }
+}
